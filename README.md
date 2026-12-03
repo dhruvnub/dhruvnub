@@ -1,6 +1,6 @@
 <!--
   github.com/dhruvnub — profile README
-  Fill in: dwve2005@gmail.com] · [dhruv-raturi] · [dhruvnub]
+  Fill in: dhruvraturi.work@gmail.com] · [dhruv-raturi] · [dhruvnub]
   Snake colors live in .github/workflows/snake.yml, not here.
   The &v=2 on capsule-render URLs busts GitHub's image cache — leave it.
 -->
@@ -58,7 +58,7 @@ $ uptime
         <li>slowly getting comfortable with <b>Python</b></li>
         <li>into ML and computer vision, still learning how it all fits together</li>
         <li>learning in public, which means the mistakes are public too</li>
-        <li>reach me → <a href="mailto:[dwve2005@gmail.com]">dwve2005@gmail.com</a></li>
+        <li>reach me → <a href="mailto:[dhruvraturi.work@gmail.com]">dhruvraturi.work@gmail.com</a></li>
       </ul>
       <br />
       <details>
@@ -149,7 +149,7 @@ $ uptime
     <img src="https://img.shields.io/badge/x-0D1117?style=for-the-badge&logo=x&logoColor=22D3EE" alt="" />
   </a>
   &nbsp;
-  <a href="mailto:dwve2005@gmail.com]">
+  <a href="mailto:dhruvraturi.work@gmail.com]">
     <img src="https://img.shields.io/badge/email-0D1117?style=for-the-badge&logo=gmail&logoColor=22D3EE" alt="" />
   </a>
 </p>
